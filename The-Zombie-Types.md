@@ -18,7 +18,7 @@ This zombie's drops are:
 - Spawns in vanilla deserts, savannas, and badlands.
 
 ## Fiery Zombie
-<img width="150" alt="Fiery" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/31bb73b7-5847-42dc-987f-2049fb17d2f0">
+<img width="150" alt="Fiery" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/8df57ba4-687e-42de-8bbc-f2ab4c42c20e">
 
 This zombie's drops are:
 ### Common
@@ -31,6 +31,7 @@ This zombie's drops are:
 - Spawns in any vanilla land biome in the Overworld.
 
 ## Foolish Zombie
+<img width="150" alt="Foolish" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/cfb03fa2-691f-412d-b786-a6320fc9a499">
 
 
 This zombie's drops are:
@@ -62,6 +63,7 @@ This zombie's drops are:
 - Spawns in any vanilla snowy or taiga biome.
 
 ## Fungal Zombie
+<img width="150" alt="Fungal" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/2a17e896-59e0-4582-82ec-6580d9fcf533">
 
 
 This zombie's drops are:
@@ -76,7 +78,7 @@ This zombie's drops are:
 - Spawns in mushroom fields.
 
 ## Rich Zombie
-
+<img width="150" alt="Rich" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/f8a40804-d0ac-474c-9477-0e6968cef48d">
 
 This zombie's drops are:
 ### Common
@@ -90,7 +92,7 @@ This zombie's drops are:
 - Spawns in any land biome in the Overworld.
 
 ## Scorched Zombie
-
+<img width="150" alt="Scorched" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/9c0480fd-905f-41de-9682-1ce33bf49d9d">
 
 This zombie's drops are:
 ### Common
@@ -103,7 +105,7 @@ This zombie's drops are:
 - Spawns in any land biome in the Overworld.
 
 ## Soggy Zombie
-
+<img width="150" alt="Soggy" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/00a2c923-bf9d-4099-93f6-72aecf9ab6b9">
 
 This zombie's drops are:
 ### Common
