@@ -103,6 +103,19 @@ This zombie's drops are:
 ### Specs
 - Spawns in any land biome in the Overworld.
 
+## Smart Zombie
+<img width="150" alt="Smart" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/58d6b4b5-73f3-4563-8b98-cb32ada88a3e">
+
+This zombie's drops are:
+### Common
+- Rotten Flesh
+- Paper
+### Rare
+- Enchanted Book
+- Enchanted Book
+### Specs
+- Spawns in vanilla jungles, swamps, mangrove swamps, warm ocean, and mushroom fields.
+
 ## Soggy Zombie
 <img width="150" alt="Soggy" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/00a2c923-bf9d-4099-93f6-72aecf9ab6b9">
 
@@ -115,5 +128,20 @@ This zombie's drops are:
 - Red Mushroom
 - Brown Mushroom
 - Potato
+### Specs
+- Spawns in vanilla jungles, swamps, mangrove swamps, warm ocean, and mushroom fields.
+
+## Stupid Zombie
+<img width="150" alt="Stupid" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/f56e7d9c-b61d-42c0-8bea-cb96f1611ba5">
+
+This zombie's drops are:
+### Common
+- Rotten Flesh
+- Wheat Seeds
+### Rare
+- Torch
+- Oak Planks
+- Oak Sapling
+- Stick
 ### Specs
 - Spawns in vanilla jungles, swamps, mangrove swamps, warm ocean, and mushroom fields.
