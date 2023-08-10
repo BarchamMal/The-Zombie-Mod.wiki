@@ -1,7 +1,5 @@
-# Welcome to the The-Zombie-Mod wiki!
+# Welcome to The-Zombie-Mod Wiki!
 
-This mod is made to add many types of zombies
-and for them to replace the normal ones. The
-new zombies this mod adds are much weaker than
-normal zombies, having only 2.5f hearts and
-only doing 0.5f damage.
+Welcome to the official wiki for **The Zombie Mod** – your gateway to a realm teeming with unique zombie varieties and exciting gameplay changes. Dive into the world of Minecraft like never before as you encounter an array of specialized undead adversaries, each with their own characteristics, lore, and challenges to face.
+
+The zombies in this mod were made to be relatively weak compared to vanilla zombies. With just 2 1/2 hearts and 1 attack damage they should be easy pickings -- just, try not to get burned and frozen!
