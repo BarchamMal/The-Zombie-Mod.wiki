@@ -1,4 +1,3 @@
-# The Zombie types
 Here are all the types of zombies.
 There are 6 types presently.
 
