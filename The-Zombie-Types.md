@@ -104,6 +104,25 @@ Any vanilla snowy or taiga biome.
 
 Mushroom fields.
 
+## Hungry Zombie
+<img width="150" alt="Hungry" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/d8c98a2c-3811-4a76-b1fa-1d82d183caa8">
+
+*Lore: Wandering far from they're homes, some people forgot to bring supplies for a long journey. Dying of starvation, they became hostile, aggressive, beings who seek to kill all living things.*
+
+### Drops
+
+|Rarity | Item                 |
+|-------|----------------------|
+|Common | Rotten Flesh         |
+|Common | Bowl                 |
+|Rare   | Glass Bottle         |
+|Rare   | Glass Bottle         |
+|Rare   | Bucket               |
+
+### Spawning Locations
+
+Any land biome in the Overworld.
+
 ## Rich Zombie
 
 <img width="150" alt="Rich" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/f8a40804-d0ac-474c-9477-0e6968cef48d">
@@ -182,7 +201,7 @@ Any vanilla land biome in the Overworld.
 
 ### Spawning Locations
 
-Vanilla jungles, swamps, mangrove swamps, warm ocean, and mushroom fields.
+Any vanilla land biome in the Overworld.
 
 ## Stupid Zombie
 
