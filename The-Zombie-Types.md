@@ -1,12 +1,12 @@
 # The Zombie Mod - Additional Zombie Types
 
-Welcome to the world of **The Zombie Mod**, where the undead roam with new variations! This mod introduces a collection of unique zombie types to spice up your Minecraft experience. Each zombie type has its own distinct appearance, drops, and spawning locations, adding diversity and challenges to your survival adventures.
+Welcome to **The Zombie Mod**, where DEI finally hit the zombie community! I've added a bunch of new zombies, which of course, by a bunch I mean, eleven, a lot or a little is your choice. They all fight like zombies, but some of them have... extra traits. They spawn in different areas and should liven up your world quite a bit.
 
 ## Dry Zombie
 
-<img width="150" alt="Foolish" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/86574688-968e-4607-8622-2a72f1f9772b">
+<img width="150" alt="Dry" src="https://github.com/user-attachments/assets/8ce37321-273b-40c8-8607-7999e4d5294e">
 
-*Lore: Originally nomads who have failed to find water in the desert regions during their travel, these zombies have become dried out and are now hostile to all living things.*
+*Lore: Originally desert dwellers who searched long and--apparently unsuccessfully--for water, they have dried out and now they would like you to join them!*
 
 ### Drops
 
@@ -24,9 +24,9 @@ Vanilla deserts, savannas, and badlands.
 
 ## Fiery Zombie
 
-<img width="150" alt="Foolish" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/8df57ba4-687e-42de-8bbc-f2ab4c42c20e">
+<img width="150" alt="Foolish" src="https://github.com/user-attachments/assets/990a6eb1-d39c-4305-8627-9bf6243ec9a6">
 
-*Lore: These zombies are the result of adventurers who got a little too close to lava. They seek to burn all living things.*
+*Lore: These fine fellows might have strayed to close to lava at some point in time... But they didn't burn, they Netheresized. Similar to fossilization, but they're now half lava. You might want to keep them away from forests.*
 
 ### Drops
 
@@ -43,9 +43,9 @@ Any vanilla land biome in the Overworld.
 
 ## Foolish Zombie
 
-<img width="150" alt="Foolish" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/cfb03fa2-691f-412d-b786-a6320fc9a499">
+<img width="150" alt="Foolish" src="https://github.com/user-attachments/assets/cc80c4a8-5cc7-4fc0-9a7b-e5332945faa7">
 
-*Lore: These zombies are the result of miners who spent their life looking for gold in dangerous places. Their greed got the best of them, and their life was cut short. Now they seek your stuff.*
+*Lore: These idiots were of the kind who insist on keeping on mining the cavern cause "theres more ores up there" and they didn't survive to smelt the ores... Now they want whatever **you** might have.*
 
 ### Drops
 
@@ -65,9 +65,9 @@ Any vanilla badlands biomes.
 
 ## Frozen Zombie
 
-<img width="150" alt="Frozen" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/9a99a3bc-8c6c-46ae-b527-3bb89bca4324">
+<img width="150" alt="Frozen" src="https://github.com/user-attachments/assets/e2f708ce-77fc-4944-9a0a-e372242ce253">
 
-*Lore: This zombie's icy heart and frigid appearance tell a chilling tale. It roams the frozen wastelands, seeking to freeze all living things.*
+*Lore: This zombie either didn't know how to swim, or forgot to turn on his furnace one night, regardless, he isn't happy about it. He wants to kill you.*
 
 ### Drops
 
@@ -88,7 +88,7 @@ Any vanilla snowy or taiga biome.
 
 <img width="150" alt="Fungal" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/2a17e896-59e0-4582-82ec-6580d9fcf533">
 
-*Lore: Emerging from the depths of dark mushroom-covered lands, the Fungal Zombie is a reminder that decay and growth go hand in hand.*
+*Lore: These zombies (if you can call them that) didn't die from anything normal. They died from an excessive consumption of mushrooms, which addled their brains and yellowed their teeth. That said, they want you to join them.*
 
 ### Drops
 
@@ -105,9 +105,9 @@ Any vanilla snowy or taiga biome.
 Mushroom fields.
 
 ## Hungry Zombie
-<img width="150" alt="Hungry" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/d8c98a2c-3811-4a76-b1fa-1d82d183caa8">
+<img width="150" alt="Hungry" src="https://github.com/user-attachments/assets/637d981c-9caa-464d-bfe4-bd39c7c738c7">
 
-*Lore: Wandering far from they're homes, some people forgot to bring supplies for a long journey. Dying of starvation, they became hostile, aggressive, beings who seek to kill all living things.*
+*Lore: Some might say they didn't have food, that they went on a journey without sufficient supplies... But me? No! I say they were dolts and forgot to eat.*
 
 ### Drops
 
@@ -125,9 +125,9 @@ Any land biome in the Overworld.
 
 ## Rich Zombie
 
-<img width="150" alt="Rich" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/f8a40804-d0ac-474c-9477-0e6968cef48d">
+<img width="150" alt="Rich" src="https://github.com/user-attachments/assets/4b3b7c98-54b6-4d23-bd16-fe6d24b70985">
 
-*Lore: With glistening emerald eyes, the Rich Zombie is a rare sight. It once pursued wealth, and now it guards its treasures, attacking anyone who comes too close.*
+*Lore: Though rather well off, these fools found out the hard way that money can't buy everything, they might have enjoyed life, but it wasn't as long as it could have been. They'll probably attack you for not respecting them, which means, you know, existing.*
 
 ### Drops
 
@@ -145,9 +145,9 @@ Any land biome in the Overworld.
 
 ## Scorched Zombie
 
-<img width="150" alt="Scorched" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/9c0480fd-905f-41de-9682-1ce33bf49d9d">
+<img width="150" alt="Scorched" src="https://github.com/user-attachments/assets/39f109bd-8459-47c3-b96f-3e2576508ffc">
 
-*Lore: Death by burning is a terrible fate. These zombies are the result of those who have suffered such a fate. They seek to make others suffer the same.*
+*Lore: Death by fire is a terrible way to go, nevertheless, it's not uncommon. These poor souls are the result of those who have gone that way. Not at all happy about it and probably muttering something about "it's not fair", they seek to make you feel true pain.*
 
 ### Drops
 
@@ -165,9 +165,10 @@ Any land biome in the Overworld.
 
 ## Smart Zombie
 
-<img width="150" alt="Smart" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/58d6b4b5-73f3-4563-8b98-cb32ada88a3e">
+<img width="150" alt="Smart" src="https://github.com/user-attachments/assets/e34267b1-3e6d-4b0e-a778-b91a9d24e18e">
 
-*Lore: This zombie, with a spark of intelligence, wanders through the lush landscapes, driven by a desire for knowledge. Its mysterious aura draws the curious.*
+*Lore: Smart? Zombie? Yeah, but not really... Look closely, what do you see? I see Steve! with hair dyed green, green gloves, and a piece of cardboard painted green. Not a zombie, but a Steve, who after long days of Minecraft, figured out, if you can't lick em, join em. So I guess that means he'll have to attack you to blend in.*
+
 
 ### Drops
 
@@ -184,9 +185,9 @@ Any vanilla land biome in the Overworld.
 
 ## Soggy Zombie
 
-<img width="150" alt="Soggy" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/00a2c923-bf9d-4099-93f6-72aecf9ab6b9">
+<img width="150" alt="Soggy" src="https://github.com/user-attachments/assets/942c2c6f-6190-459e-8404-1639c2cc8a719">
 
-*Lore: Rising from the depths of wetlands and soggy marshes, the Soggy Zombie is a damp reminder of the waters that once embraced it.*
+*Lore: Probably met their doom in a swamp or Mangrove swamp, maybe even a river... But regardless, they don't like being dead, and covered in mud and moss, so they want to get their anger out on you.*
 
 ### Drops
 
@@ -205,9 +206,9 @@ Any vanilla land biome in the Overworld.
 
 ## Stupid Zombie
 
-<img width="150" alt="Stupid" src="https://github.com/BarchamMal/The-Zombie-Mod/assets/115943779/f56e7d9c-b61d-42c0-8bea-cb96f1611ba5">
+<img width="150" alt="Stupid" src="https://github.com/user-attachments/assets/027c8ed0-4e38-44f5-b418-7b5c8903a28a">
 
-*Lore: The Stupid Zombie is a headless zombie that wanders aimlessly, bumping into things. It is a reminder that the brain is the most important organ -- unless you're a zombie.*
+*Data: 3(0) too many coffees and uhh, about 10 too many years programming using Java. These wretches forgot to sleep, they wrote once, and debugged (or tried to) anywhere. They never lived as true humans, and even now they want to kill you, because if they don't... who knows? You might make the same mistake.*
 
 ### Drops
 
